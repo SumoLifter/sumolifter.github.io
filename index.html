@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Yihui Yang is a master's student at Huazhong University of Science and Technology currently seeking an internship. Interests include LLM reasoning and AI agents.">
+<meta name="description" content="Yihui Yang is a master's student at Huazhong University of Science and Technology, currently seeking internships in LLM Post-Training and Agent Engineering.">
 <title>Yihui Yang</title>
 <script type="application/ld+json">
 {
@@ -12,12 +12,12 @@
   "mainEntity": {
     "@type": "Person",
     "name": "Yihui Yang",
-    "description": "Master’s student currently seeking an internship.",
+    "description": "Master's student working on LLM post-training and AI agents, currently seeking internships in LLM Post-Training and Agent Engineering.",
     "affiliation": {
       "@type": "CollegeOrUniversity",
       "name": "Huazhong University of Science and Technology"
     },
-    "knowsAbout": ["Large language model reasoning", "AI agents"]
+    "knowsAbout": ["LLM post-training", "AI agents", "SFT", "GRPO", "Loop Transformers", "Agent systems"]
   }
 }
 </script>
@@ -139,16 +139,19 @@ body { margin: 0; }
   background: linear-gradient(var(--blue),var(--blue)) center / 100% 1px no-repeat,linear-gradient(var(--blue),var(--blue)) center / 1px 100% no-repeat;
 }
 #yihui-home .bio {
-  grid-area: bio; display: grid; grid-template-columns: minmax(0,52.3%) minmax(0,1fr);
-  align-items: center; padding-block: clamp(20px,2.75cqw,32px);
-  font-size: clamp(15px,1.85cqw,18px); line-height: 1.52;
+  grid-area: bio; display: grid;
+  grid-template-columns: minmax(0,1.35fr) minmax(0,1.04fr) minmax(0,1fr);
+  align-items: start; gap: 14px clamp(18px,2.6cqw,34px);
+  padding: clamp(18px,2.3cqw,29px) var(--trim);
+  font-size: clamp(15px,1.65cqw,17px); line-height: 1.48;
 }
-#yihui-home .bio > p { padding-inline: var(--trim) clamp(16px,2.6cqw,28px); }
-#yihui-home .availability { display: block; margin-top: .18em; font-weight: 600; color: var(--blue); }
-#yihui-home .interests { border-left: 1px solid var(--rule); padding-inline: clamp(16px,2.6cqw,28px) var(--trim); }
-#yihui-home .interests p + p { margin-top: .18em; }
-#yihui-home .phrase { display: inline-block; }
-#yihui-home .phrase-group { display: inline-block; max-width: 100%; }
+#yihui-home .bio p { min-width: 0; text-wrap: pretty; }
+#yihui-home .bio strong { font-weight: 600; }
+#yihui-home .bio .term { display: inline-block; }
+#yihui-home .bio .availability {
+  border-inline-start: 3px solid var(--magenta); padding-inline-start: clamp(10px,1.35cqw,17px);
+}
+#yihui-home .availability strong { color: var(--blue); font-weight: 700; }
 #yihui-home .projects { --edge: clamp(5px,.7cqw,8px); }
 #yihui-home .projects h2 {
   position: relative; isolation: isolate; padding: .41em var(--trim) .46em;
@@ -217,11 +220,14 @@ body { margin: 0; }
   text-decoration-color: var(--link-ink); text-decoration-thickness: 2px;
 }
 #yihui-home .email-link, #yihui-home .resume-link { font:italic 16px/1.4 Georgia,serif; }
+@container (max-width: 880px) {
+  #yihui-home .bio { grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); }
+  #yihui-home .bio .availability { grid-column: 1 / -1; }
+}
+@container (max-width: 580px) {
+  #yihui-home .bio { grid-template-columns: minmax(0,1fr); row-gap: 10px; }
+}
 @container (max-width: 660px) {
-  #yihui-home .bio { display:block; padding-inline:var(--trim); }
-  #yihui-home .bio > p, #yihui-home .interests { border:0; padding:0; }
-  #yihui-home .interests { margin-top:.3em; }
-  #yihui-home .interests p { text-wrap:pretty; }
   #yihui-home .cover-screen { background-size:5px 5px; }
 }
 @container (max-width: 520px) {
@@ -271,11 +277,9 @@ body { margin: 0; }
         <span class="crop" aria-hidden="true"></span>
       </div>
       <div class="bio">
-        <p><span class="phrase">I’m a master’s student at</span> <span class="phrase-group"><span class="phrase">Huazhong University</span> <span class="phrase">of Science and Technology.</span></span> <strong class="availability">I’m currently looking for an internship.</strong></p>
-        <div class="interests">
-          <p>I study how large language models learn to reason.</p>
-          <p>I’m also interested in building AI agents.</p>
-        </div>
+        <p>I'm a master's student at Huazhong University of Science and Technology, working on <strong><span class="term">LLM post-training</span> and <span class="term">AI agents</span></strong>.</p>
+        <p>My work explores SFT, GRPO, <span class="term">Loop Transformers</span>, <span class="term">and Agent systems</span>.</p>
+        <p class="availability">Currently seeking internships in <strong class="term">LLM Post-Training</strong> <span class="term">and <strong>Agent Engineering</strong></span>.</p>
       </div>
     </div>
     <section class="projects" aria-label="Selected projects">
