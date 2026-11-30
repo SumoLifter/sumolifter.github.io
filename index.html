@@ -205,6 +205,8 @@ body { margin: 0; }
   font-size: clamp(13px,1.55cqw,16px); line-height: 1.35; font-variant-numeric: tabular-nums;
 }
 #yihui-home .project-result strong { color: var(--blue); font-weight: 600; }
+#yihui-home .project-result a { color: inherit; text-underline-offset: .2em; }
+#yihui-home .project-result a:is(:hover, :focus-visible) { text-decoration-thickness: 2px; }
 #yihui-home .contact-footer {
   display: grid; grid-template-columns: repeat(3,max-content); justify-content: space-between; align-items: baseline;
   position: relative; padding: var(--row-space) var(--trim);
@@ -313,7 +315,7 @@ body { margin: 0; }
         <div class="project-copy">
           <h3>ShuTong</h3>
           <p>I built an AI workflow that turns clinical cases into teaching questions and revises them after quality checks.</p>
-          <p class="project-result"><span>In daily use at</span> <strong>Wuhan Union Hospital</strong></p>
+          <p class="project-result"><span>In daily use at</span> <strong><a href="https://stedu.whuh.com/login" aria-label="Wuhan Union Hospital clinical teaching platform">Wuhan Union Hospital</a></strong></p>
         </div>
       </article>
     </section>
