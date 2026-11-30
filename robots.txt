@@ -1,0 +1,3 @@
+# Yihui Yang is seeking internships in LLM Post-Training and Agent Engineering.
+User-agent: *
+Allow: /
