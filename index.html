@@ -267,6 +267,10 @@ body { margin: 0; }
   text-decoration-color: var(--link-ink); text-decoration-thickness: 2px;
 }
 #yihui-home .email-link, #yihui-home .resume-link { font:italic 16px/1.4 Georgia,serif; }
+@container (min-width: 860px) {
+  #yihui-home .bio .bio-intro { text-wrap: pretty; }
+  #yihui-home .bio-school, #yihui-home .bio-focus { display: inline-block; max-width: 100%; }
+}
 @container (max-width: 660px) {
   #yihui-home .cover-screen { background-size:5px 5px; }
 }
@@ -323,7 +327,8 @@ body { margin: 0; }
         </button>
       </div>
       <div class="bio">
-        <p>I'm a master's student at Huazhong University of Science and Technology, working on <strong><span class="term">LLM post-training</span> and <span class="term">AI agents</span></strong>. My advisor is <a class="advisor-link term" href="https://qinbinli.com/">Prof. Qinbin Li</a>.</p>
+        <p class="bio-intro">I'm a master's student at <span class="bio-school">Huazhong University of Science and Technology,</span> <span class="bio-focus">working on <strong><span class="term">LLM post-training</span> and <span class="term">AI agents</span></strong>.</span></p>
+        <p>My advisor is <a class="advisor-link term" href="https://qinbinli.com/">Prof. Qinbin Li</a>.</p>
         <p>My work explores SFT, GRPO, <span class="term">Loop Transformers</span>, and <span class="term">Agent systems</span>.</p>
         <p class="availability">Currently seeking internships in <strong class="term">LLM Post-Training</strong> and <strong class="term">Agent Engineering</strong>.</p>
       </div>
