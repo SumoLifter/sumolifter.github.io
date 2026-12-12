@@ -795,8 +795,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           </div>
           <div class="project-details">
             <p class="project-spec"><span class="model">Qwen3-0.6B</span> · SFT + LoRA-GRPO</p>
-            <p>I trained a travel agent to handle booking changes, rewarding completed tasks and penalizing repeated tool calls.</p>
-            <p class="project-result"><strong>62.44%</strong> <span>Task success with GRPO</span> <span class="sample">281 of 450 tasks completed</span> <span class="stage-scores"><span>Untuned 2.22%</span> <span>SFT 25.56%</span></span></p>
+            <p>I trained a multi-turn customer service agent, rewarding task completion and penalizing repeated tool calls. With a <span class="term">128-token</span> cap per turn, success rose from 2.22% to 25.56% after SFT and <span class="metric">62.44% after GRPO</span>.</p>
+            <p class="project-result">
+              <strong>63.11%</strong>
+              <span>Task success with a <span class="term">256-token</span> cap per turn</span>
+              <span class="sample"><span class="term">Qwen3-0.6B</span> completed 284 of 450 tasks, 22 more than the official <span class="term">Qwen3-8B</span> (<span class="metric">58.22%</span>).</span>
+            </p>
           </div>
         </div>
       </article>
@@ -823,7 +827,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           </div>
           <div class="project-details">
             <p class="project-spec"><span class="model">Qwen3-0.6B</span> · Shared-weight recurrent computation</p>
-            <p>I ran the middle 14 layers twice, training only a <span class="term">1,025-parameter</span> gate to scale each token’s residual update.</p>
+            <p>I built a <span class="metric">custom vLLM</span> inference backend with <span class="metric">CUDA Graph</span> support. Two passes through the middle 14 layers share weights and use separate KV caches. I trained only a <span class="term">1,025-parameter</span> gate to scale residual updates.</p>
             <p class="project-result"><strong>1,050</strong> <span>Math problems solved</span> <span class="sample">Up from 992 out of 1,869</span></p>
           </div>
         </div>
